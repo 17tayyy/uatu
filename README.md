@@ -91,7 +91,12 @@ of the Mediterranean coast and the Balearic Islands are recorded too.
 
 ## How it works
 
-![Architecture: recorder and worker on a homelab, PostGIS in the middle, dashboard and phone notifications out](docs/architecture.png)
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/architecture-dark.png">
+    <img src="docs/architecture.png" alt="Architecture: recorder and worker on a homelab, PostGIS in the middle, dashboard and phone notifications out">
+  </picture>
+</p>
 
 The techniques (CFAR detection, Doppler shift, pairing by the Hungarian method, local AIS
 coverage, fixed objects), why each is needed and what real data taught about them are in
